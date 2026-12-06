@@ -1,0 +1,151 @@
+{
+  "tags": [
+    "third-party",
+    "blind_squirrel",
+    "seed-1123691133",
+    "system1",
+    "systemone",
+    "policy-heuristic",
+    "exploration-hypothesis-range-search",
+    "chat-controller",
+    "long-horizon",
+    "agent",
+    "blindsquirrel"
+  ],
+  "opaque": {
+    "system1_routes": {
+      "graph_path": 1291,
+      "decision_model (logprobs)": 0,
+      "decision_model (fallback_score)": 0,
+      "exploration": 4673,
+      "random_escape": 0,
+      "decision_model (systemone)": 0,
+      "goose_exploration": 44,
+      "object contact": 65,
+      "response click": 0,
+      "repeat motion": 46,
+      "clear sequence": 0,
+      "archive frontier": 109,
+      "trajectory replay": 23,
+      "linear plan": 0,
+      "effect check": 0,
+      "animation cue": 0,
+      "motor program": 1640,
+      "controlled effect": 1896,
+      "pair setup": 53,
+      "pair probe": 71,
+      "spatial exploration": 0,
+      "hypothesis test": 0,
+      "hypothesis use": 0,
+      "response exploration": 0
+    },
+    "decision_policy": "heuristic",
+    "exploration_profile": "hypothesis-range-search",
+    "systemone_outcomes": {
+      "selected": 0,
+      "low_confidence": 0,
+      "abstained": 0,
+      "probe_gap": 0,
+      "request_error": 0,
+      "cooldown": 0,
+      "order_disagreement": 0
+    },
+    "systemone_by_game": {
+      "ls20-9607627b": {
+        "routes": {
+          "exploration": 4673,
+          "repeat motion": 46,
+          "object contact": 65,
+          "trajectory replay": 23,
+          "goose_exploration": 44,
+          "pair setup": 53,
+          "pair probe": 71,
+          "controlled effect": 1896,
+          "archive frontier": 109,
+          "motor program": 1640,
+          "graph_path": 1291
+        },
+        "outcomes": {}
+      }
+    },
+    "chat_controller": {
+      "model": "inkling-mini-ud-q3-k-xl",
+      "review_model": null,
+      "by_game": {
+        "ls20-9607627b": {
+          "chat_hypothesis_invalid": 2,
+          "chat_hypothesis_witness_conflict": 1
+        }
+      },
+      "output_token_limit": 192,
+      "reasoning_effort": "medium",
+      "hypothesis_format": "inkling-notes"
+    }
+  },
+  "card_id": "fa1ab19a-5712-4dd0-9570-700c67845811",
+  "score": 0.5138440631900798,
+  "environments": [
+    {
+      "id": "ls20-9607627b",
+      "runs": [
+        {
+          "guid": "43e50f1e-1485-4b56-b70c-ce77aa08ed55",
+          "score": 0.5138440631900798,
+          "levels_completed": 1,
+          "actions": 10058,
+          "resets": 147,
+          "state": "GAME_OVER",
+          "completed": false,
+          "level_scores": [
+            14.387633769322234,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "level_actions": [
+            58,
+            10000,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "level_baseline_actions": [
+            22,
+            123,
+            73,
+            84,
+            96,
+            192,
+            186
+          ]
+        }
+      ],
+      "score": 0.5138440631900798,
+      "actions": 10058,
+      "levels_completed": 1,
+      "completed": false,
+      "level_count": 7,
+      "resets": 147
+    }
+  ],
+  "tags_scores": [
+    {
+      "id": "keyboard",
+      "score": 0.5138440631900798,
+      "levels_completed": 1,
+      "actions": 10058,
+      "number_of_levels": 7,
+      "number_of_environments": 1
+    }
+  ],
+  "total_environments_completed": 0,
+  "total_environments": 1,
+  "total_levels_completed": 1,
+  "total_levels": 7,
+  "total_actions": 10058
+}

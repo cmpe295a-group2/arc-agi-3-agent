@@ -1,0 +1,15 @@
+{
+  "agent": "random",
+  "game": "re86",
+  "revision": "re86-8af5384d",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 99,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "e573dc9d8cdc3a948e4e0888385874b67bdea3c4244aca84ae1c13819b0a76e9",
+  "moves_sha256": "8f99b7468f33812ad9128d9bb406fb008ef73f6bf8680e05d761ee2a4067acdb"
+}

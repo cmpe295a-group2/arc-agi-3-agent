@@ -1,0 +1,15 @@
+{
+  "agent": "random",
+  "game": "dc22",
+  "revision": "dc22-fdcac232",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 77,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "600c51f1e99d26bc4b90bcb1677f71b6dc9eac10c0390253fbfce3b46544f4bb",
+  "moves_sha256": "4b2e05e8d370f1582e4fb92ebde18699e3688a832037a68c831cde04d0ea8ffd"
+}

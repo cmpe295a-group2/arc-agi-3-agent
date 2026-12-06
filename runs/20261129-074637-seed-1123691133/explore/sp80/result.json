@@ -1,0 +1,17 @@
+{
+  "agent": "explore",
+  "game": "sp80",
+  "revision": "sp80-589a99af",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10012,
+  "cleared_costs": [
+    12
+  ],
+  "won": false,
+  "resets": 348,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "c1e2bc7552f106af369ec613fd945a4f35d8a3ce01cd648615188bd5dc008c52",
+  "moves_sha256": "a31560a96dac1d092af2dff649e0ccfd91c458116941b7fdd00bba3d09329b75"
+}

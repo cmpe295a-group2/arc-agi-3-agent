@@ -1,0 +1,17 @@
+{
+  "agent": "explore",
+  "game": "sk48",
+  "revision": "sk48-d8078629",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 15406,
+  "cleared_costs": [
+    5406
+  ],
+  "won": false,
+  "resets": 52,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "9f33cb34a4f30227f28f3e8bc884dc68ee49baf007f2cd3c4d518404248903fd",
+  "moves_sha256": "1d1b06ff1d04050cbc51e58c4c99e7d65d3080290f7644b1d467cca99f15cec0"
+}

@@ -1,0 +1,17 @@
+{
+  "agent": "hybrid",
+  "game": "ls20",
+  "revision": "ls20-9607627b",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 16726,
+  "cleared_costs": [
+    6726
+  ],
+  "won": false,
+  "resets": 198,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "d917a545d544522bffe07c25aacf8c95643e46bf636b8407858aa45dbeed626c",
+  "moves_sha256": "4ddabcc482a0e6d56f03f45e31532e3d472723113aaee3a458032724878b254a"
+}

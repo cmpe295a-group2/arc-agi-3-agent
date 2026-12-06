@@ -1,0 +1,15 @@
+{
+  "agent": "random",
+  "game": "bp35",
+  "revision": "bp35-0a0ad940",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 192,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "284a19a0ede8f17a6135db5646abf3fe04a9e384055cee1dfcdc0e41e38e01e2",
+  "moves_sha256": "27265c51d6414e64d13adf24585975665a97b18bb98a100bfeb13f8608d174fb"
+}

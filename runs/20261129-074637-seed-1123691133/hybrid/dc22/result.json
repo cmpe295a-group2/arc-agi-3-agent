@@ -1,0 +1,17 @@
+{
+  "agent": "hybrid",
+  "game": "dc22",
+  "revision": "dc22-fdcac232",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10154,
+  "cleared_costs": [
+    154
+  ],
+  "won": false,
+  "resets": 83,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "71aa7d195d6b1dc88c3c6ea03eba73db2dfb1ff4b2028c5bb1decc490c3d19bd",
+  "moves_sha256": "54a28aab12620059bfa05378ad5e317fdbf94aef429a832c20acee356cf061f0"
+}

@@ -1,0 +1,18 @@
+{
+  "agent": "bonsai",
+  "game": "ft09",
+  "revision": "ft09-0d8bbf25",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 11659,
+  "cleared_costs": [
+    1659
+  ],
+  "won": false,
+  "resets": 277,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "90b24512db47f00403507d35a50e9b6321d84d1f6a6dadf8a8233e28ed0d1215",
+  "moves_sha256": "1692fd580b9099fe5c3b0f94174746fed8d82d4b252ca609a48bead3205fccf3",
+  "model": "Ternary-Bonsai-2.5-27B-Q2_0.gguf"
+}

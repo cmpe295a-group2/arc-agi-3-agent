@@ -1,0 +1,15 @@
+{
+  "agent": "hybrid",
+  "game": "sk48",
+  "revision": "sk48-d8078629",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 23,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "4d7b4967773684b13cb1d516325989db446b6c519c9046edd862db4ad79f0408",
+  "moves_sha256": "78b0da2283caddfedda7de8012abd404df31039ce427391fcde674b1907b09cd"
+}

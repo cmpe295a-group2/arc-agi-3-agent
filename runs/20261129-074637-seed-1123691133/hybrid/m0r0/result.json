@@ -1,0 +1,17 @@
+{
+  "agent": "hybrid",
+  "game": "m0r0",
+  "revision": "m0r0-492f87ba",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10429,
+  "cleared_costs": [
+    429
+  ],
+  "won": false,
+  "resets": 67,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "b745f75f49793f760a36f6e6b63ce19c3e8aacb74e2c91c041f23a690023cd8c",
+  "moves_sha256": "97f3325247843aa3447b6f45632bfca15f01aeac35e46f43c48d3f2975364a66"
+}

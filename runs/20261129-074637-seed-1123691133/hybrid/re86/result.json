@@ -1,0 +1,15 @@
+{
+  "agent": "hybrid",
+  "game": "re86",
+  "revision": "re86-8af5384d",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 99,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "50f3a9cfc0ba86baf1011e4152423b855e6efdc7cb159dff2c39617047eae64b",
+  "moves_sha256": "e3847504ac23f1ab85c1bd96a861fadf007420c4fa1bdc1077ab3e04eab299eb"
+}

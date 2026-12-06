@@ -1,0 +1,17 @@
+{
+  "agent": "explore",
+  "game": "lp85",
+  "revision": "lp85-305b61c3",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 11079,
+  "cleared_costs": [
+    1079
+  ],
+  "won": false,
+  "resets": 3,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "5a80022b916fd2b565eda1aa4e9e8829c90d8d0271a27459ac23430f006694cd",
+  "moves_sha256": "83ab561a8717532160e4743e82651a1510e43cc1e759a0177759be63f4ed9284"
+}

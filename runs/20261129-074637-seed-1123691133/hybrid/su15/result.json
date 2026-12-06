@@ -1,0 +1,17 @@
+{
+  "agent": "hybrid",
+  "game": "su15",
+  "revision": "su15-1944f8ab",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10034,
+  "cleared_costs": [
+    34
+  ],
+  "won": false,
+  "resets": 277,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "c6251343d4b31f79ad7c8ea5e799c6c24fc729ed9ba9c2e0ccf2014eff897377",
+  "moves_sha256": "d7dbee5fde00eaf91ec67ecc14cd8acdeba3a90a792ef5d4d7966ecd5fbb3556"
+}

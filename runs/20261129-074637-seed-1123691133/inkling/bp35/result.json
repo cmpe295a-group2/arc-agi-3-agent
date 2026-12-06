@@ -1,0 +1,19 @@
+{
+  "agent": "inkling",
+  "game": "bp35",
+  "revision": "bp35-0a0ad940",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 19977,
+  "cleared_costs": [
+    9977
+  ],
+  "won": false,
+  "resets": 657,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "8a58d1a6ccf8f8691bf9be2fd11f65ff8f1a507bd84cee6bf592e1c6230cad90",
+  "moves_sha256": "3801ceee41de1b1604f0cc4daa1dd4ad1571f3e60545a9e1e6bf0d69d04d7d14",
+  "model": "Inkling-2-Mini-UD-Q3_K_XL.gguf",
+  "responses": "model_outputs/model-responses.jsonl"
+}

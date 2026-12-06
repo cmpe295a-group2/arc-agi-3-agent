@@ -1,0 +1,17 @@
+{
+  "agent": "explore",
+  "game": "ft09",
+  "revision": "ft09-0d8bbf25",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10433,
+  "cleared_costs": [
+    433
+  ],
+  "won": false,
+  "resets": 34,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "b6741d49c9608d38a97f5d6f70c4bd3a11934c8acd9b5b14190e048515873908",
+  "moves_sha256": "8c50eb53d06cfb7cc308ec1a28269cbe5436a2e4405d311c63acf0c074817a08"
+}

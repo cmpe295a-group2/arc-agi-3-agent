@@ -1,0 +1,15 @@
+{
+  "agent": "hybrid",
+  "game": "wa30",
+  "revision": "wa30-ee6fef47",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 49,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "e10d40c3899256dcaefbb871c442478b29f1df061b1e371fd1ac92e35cffc985",
+  "moves_sha256": "40fae9cf83ef81b55d87a9480b2dc1de92b17f8d672130564a9d1c8dfe6fbb56"
+}

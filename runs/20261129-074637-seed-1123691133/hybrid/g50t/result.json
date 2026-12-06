@@ -1,0 +1,17 @@
+{
+  "agent": "hybrid",
+  "game": "g50t",
+  "revision": "g50t-5849a774",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 15163,
+  "cleared_costs": [
+    5163
+  ],
+  "won": false,
+  "resets": 115,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "8f227b4072cc8d719649eeae108042829a7fecbc70480750a80d67d3759f035e",
+  "moves_sha256": "2d4f81c9b1b9b8c59da5ea7fbdcb1ee6f314513fc6bd98cbeb71a007537b8e04"
+}

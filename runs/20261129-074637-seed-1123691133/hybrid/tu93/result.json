@@ -1,0 +1,15 @@
+{
+  "agent": "hybrid",
+  "game": "tu93",
+  "revision": "tu93-0768757b",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 196,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "dc90f1936fb900ca2400fdaeeefe48b577566950e5b83ba07ee2785f269979b5",
+  "moves_sha256": "5ef3298c763719b9712f360493d7f6e638dae987f063d9c62abc38da88d7e7e5"
+}

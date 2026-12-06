@@ -1,0 +1,15 @@
+{
+  "agent": "hybrid",
+  "game": "ka59",
+  "revision": "ka59-38d34dbb",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 99,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "3dcc10a7da9d2427f166e9a2907de280d50d1e4d2e30e67dde4631adecb85b73",
+  "moves_sha256": "51a691b98643275afb5abb6e89d4a054008bc12d09a8c8e22e7d1feb5ee59208"
+}

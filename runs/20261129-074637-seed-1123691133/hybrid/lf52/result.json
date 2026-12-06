@@ -1,0 +1,17 @@
+{
+  "agent": "hybrid",
+  "game": "lf52",
+  "revision": "lf52-271a04aa",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10025,
+  "cleared_costs": [
+    25
+  ],
+  "won": false,
+  "resets": 2,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "b915aa2e9e156070f6df48ae15d3f3188a146600c165c067dbea840ce16c09d3",
+  "moves_sha256": "72bfe788a0fb0a2255fbd8f9a84bcaa30e116642e77cc564b7ee0111c9d184a5"
+}

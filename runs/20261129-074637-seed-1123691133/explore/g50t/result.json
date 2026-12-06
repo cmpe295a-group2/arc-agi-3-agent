@@ -1,0 +1,15 @@
+{
+  "agent": "explore",
+  "game": "g50t",
+  "revision": "g50t-5849a774",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 76,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "318123503572f8596417206e18b837531942a542aa843ab56b76bed9959469d0",
+  "moves_sha256": "e7cc550f4c54fbf8e71c8177986870b421e17a6fb1fd5e4ef9b7d3c927fe49e6"
+}

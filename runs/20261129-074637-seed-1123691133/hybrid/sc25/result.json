@@ -1,0 +1,17 @@
+{
+  "agent": "hybrid",
+  "game": "sc25",
+  "revision": "sc25-635fd71a",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 14307,
+  "cleared_costs": [
+    4307
+  ],
+  "won": false,
+  "resets": 414,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "59872079bff31e0346e2b90c1069170bc6f14dcd5673e93e8c5f5709993b6728",
+  "moves_sha256": "b5d9f3789f00acbc63eec97317aef3793e9039af3084e2eec32b6d39be6b8bba"
+}

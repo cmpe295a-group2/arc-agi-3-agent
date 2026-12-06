@@ -1,0 +1,15 @@
+{
+  "agent": "random",
+  "game": "cn04",
+  "revision": "cn04-2fe56bfb",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 131,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "76a9a1a72a5d33ed75d7338361bb32bc09706e96058272ef52f40acd091f955b",
+  "moves_sha256": "493ef24a95e8a52eaf375a43d327170a16bca1a32dae2aebeabc82303ac4f5b1"
+}

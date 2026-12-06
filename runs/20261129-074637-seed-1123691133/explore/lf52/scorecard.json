@@ -1,0 +1,82 @@
+{
+  "tags": [
+    "focused-10000",
+    "seed-1123691133",
+    "just_explore"
+  ],
+  "card_id": "d107507f-cce2-4a57-9038-e152c074b648",
+  "score": 0.0,
+  "environments": [
+    {
+      "id": "lf52-271a04aa",
+      "runs": [
+        {
+          "guid": "1232c357-cdae-466a-93f2-747a679c2ed0",
+          "score": 0.0,
+          "levels_completed": 0,
+          "actions": 10000,
+          "resets": 98,
+          "state": "GAME_OVER",
+          "completed": false,
+          "level_scores": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "level_actions": [
+            10000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "level_baseline_actions": [
+            32,
+            81,
+            60,
+            71,
+            205,
+            148,
+            244,
+            109,
+            164,
+            225
+          ]
+        }
+      ],
+      "score": 0.0,
+      "actions": 10000,
+      "levels_completed": 0,
+      "completed": false,
+      "level_count": 10,
+      "resets": 98
+    }
+  ],
+  "tags_scores": [
+    {
+      "id": "click",
+      "score": 0.0,
+      "levels_completed": 0,
+      "actions": 10000,
+      "number_of_levels": 10,
+      "number_of_environments": 1
+    }
+  ],
+  "total_environments_completed": 0,
+  "total_environments": 1,
+  "total_levels_completed": 0,
+  "total_levels": 10,
+  "total_actions": 10000
+}

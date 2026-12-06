@@ -1,0 +1,15 @@
+{
+  "agent": "explore",
+  "game": "re86",
+  "revision": "re86-8af5384d",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 99,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "28cf1bba0793dd8522ff3a38a080cfd62dbe1539f1cfe265a19e1983fd844474",
+  "moves_sha256": "b727293f07e40540fb6fb0234559cacff3781e88144331447f8685e5cc580176"
+}

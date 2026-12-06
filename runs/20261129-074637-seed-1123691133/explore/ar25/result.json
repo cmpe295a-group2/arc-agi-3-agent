@@ -1,0 +1,15 @@
+{
+  "agent": "explore",
+  "game": "ar25",
+  "revision": "ar25-0c556536",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 112,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "71112e05879fae7025080b5f9c204092339b5f5921043d1d220e2446105c284f",
+  "moves_sha256": "acbd9f8a630388675fe96d74c76c9f14302b9afd4e940e83f7339eadf5d113c5"
+}

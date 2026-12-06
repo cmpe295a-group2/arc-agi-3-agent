@@ -1,0 +1,15 @@
+{
+  "agent": "random",
+  "game": "tu93",
+  "revision": "tu93-0768757b",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 196,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "747e22c86b60d941a72b6fd74e26801443847596898f20576f88e56f421354ff",
+  "moves_sha256": "278c08849b78aad5657014f743e765c5a4d1b856108539ca34953643889a267d"
+}

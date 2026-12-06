@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "arc-agi-3-agent-final"
+version = "0.1.0"
+description = "Five ARC-AGI-3 agents for the 25 official public games"
+requires-python = ">=3.12"
+dependencies = ["arc-agi==0.9.9", "arcengine==0.9.3", "numpy>=2,<3", "scipy>=1.16,<2"]
+license-files = ["THIRD_PARTY_LICENSES.txt"]
+
+[project.scripts]
+arc-five = "arc_five.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/arc_five", "src/third_party"]

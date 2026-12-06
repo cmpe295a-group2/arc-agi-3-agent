@@ -1,0 +1,15 @@
+{
+  "agent": "random",
+  "game": "lf52",
+  "revision": "lf52-271a04aa",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 102,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "d5ced493e6403491fd4adfdbdf5d990bb09d7555fb4c5485fc42fccbabf27eae",
+  "moves_sha256": "b15dab0068bda8af001958da24666f5fd8b3abd0238e10f2937e4fc01ab61551"
+}

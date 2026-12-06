@@ -1,0 +1,17 @@
+{
+  "agent": "hybrid",
+  "game": "ft09",
+  "revision": "ft09-0d8bbf25",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 11290,
+  "cleared_costs": [
+    1290
+  ],
+  "won": false,
+  "resets": 276,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "f60d3228e2104a1749aae0f21aa85c8bb8eca09604ea2f5f559f1c980e2da9c0",
+  "moves_sha256": "34c9dc573af73df06d1223994cdf554aa3c363937d500f77d5a9dcafa5d2a06f"
+}

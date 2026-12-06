@@ -1,0 +1,15 @@
+{
+  "agent": "hybrid",
+  "game": "bp35",
+  "revision": "bp35-0a0ad940",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 190,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "a7e3de33393e5d23412c57b5d1947e73a275fa534e04b73a91bbec9752f68ef9",
+  "moves_sha256": "8b6687e1e3ce04ed3dab0ff0e93193e6a652802f585a3df76ec2a7f68a08cf66"
+}

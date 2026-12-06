@@ -1,0 +1,40 @@
+Third-Party Notices
+
+ARC-AGI-3 Environments and BlindSquirrel
+
+The official ARC-AGI-3 environments and the state extraction in
+src/third_party/blind_squirrel.py, adapted from Will Dick's BlindSquirrel,
+are distributed under the MIT notice below.
+The BlindSquirrel reference is wd13ca/ARC-AGI-3-Agents at revision
+641c00ef6b149527e5268927a664a6a6d6bb13fa.
+
+MIT License
+
+Copyright (c) 2025 ARC Prize
+Copyright (c) 2026 ARC Prize Foundation
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+StochasticGoose
+
+The response-guided sampling in src/third_party/stochastic_goose.py uses online
+response counts and draws on the StochasticGoose approach developed at
+Tufa Labs by Dries Smit, with Jack Cole as adviser and reviewer.
+The reference is DriesSmit/ARC3-solution at revision
+a6e77bbf90b5438d37f2d4d35b1c4825d769844d.

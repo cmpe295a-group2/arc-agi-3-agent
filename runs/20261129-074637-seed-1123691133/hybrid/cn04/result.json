@@ -1,0 +1,17 @@
+{
+  "agent": "hybrid",
+  "game": "cn04",
+  "revision": "cn04-2fe56bfb",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 14243,
+  "cleared_costs": [
+    4243
+  ],
+  "won": false,
+  "resets": 154,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "5cb836e693c0c8ec58b054e21b3b9e99adf8d44542914f63ec1556a6d46cc315",
+  "moves_sha256": "982db09602b8b6d98e5a635074c5fef08bf8a46626f65afc7e09fc259d18ba1a"
+}

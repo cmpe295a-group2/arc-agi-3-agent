@@ -1,0 +1,17 @@
+{
+  "agent": "explore",
+  "game": "r11l",
+  "revision": "r11l-495a7899",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10116,
+  "cleared_costs": [
+    116
+  ],
+  "won": false,
+  "resets": 577,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "5a67738e532153096b70b6c57cb2aeeaf4f0c78497b2b4df9501b490bd7a88e5",
+  "moves_sha256": "b76f60a2813aca1ffebbf6ac2b3126a374c3e0f554368324162aa46beb60a9ad"
+}

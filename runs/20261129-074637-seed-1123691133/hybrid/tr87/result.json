@@ -1,0 +1,15 @@
+{
+  "agent": "hybrid",
+  "game": "tr87",
+  "revision": "tr87-cd924810",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 77,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "4e63a324414cc4902ccd999bb7f2eca8d2a373889e7f4119a61ddbe32041411f",
+  "moves_sha256": "da80e8805620dc27dfb8a53e6377cfc3a48e2ffe196cff5f488c858e92b85558"
+}

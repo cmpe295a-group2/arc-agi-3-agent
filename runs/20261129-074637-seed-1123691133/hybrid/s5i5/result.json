@@ -1,0 +1,17 @@
+{
+  "agent": "hybrid",
+  "game": "s5i5",
+  "revision": "s5i5-18d95033",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 11302,
+  "cleared_costs": [
+    1302
+  ],
+  "won": false,
+  "resets": 91,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "fa3b6e9abf40c50e8ca8e8b7355bab2986f36050c6b61b583989a0a0a4e70ad5",
+  "moves_sha256": "cfc375c3a5977bf78986cbe46a7b1982668bd4fb355e02af2cd5a55a07a97e73"
+}

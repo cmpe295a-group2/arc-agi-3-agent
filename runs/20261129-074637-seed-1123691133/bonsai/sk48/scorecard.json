@@ -1,0 +1,153 @@
+{
+  "tags": [
+    "third-party",
+    "blind_squirrel",
+    "seed-1123691133",
+    "system1",
+    "systemone",
+    "policy-heuristic",
+    "exploration-hypothesis-range-search",
+    "chat-controller",
+    "long-horizon",
+    "agent",
+    "blindsquirrel"
+  ],
+  "opaque": {
+    "system1_routes": {
+      "graph_path": 0,
+      "decision_model (logprobs)": 0,
+      "decision_model (fallback_score)": 0,
+      "exploration": 2130,
+      "random_escape": 0,
+      "decision_model (systemone)": 0,
+      "goose_exploration": 0,
+      "object contact": 70,
+      "response click": 0,
+      "repeat motion": 154,
+      "clear sequence": 0,
+      "archive frontier": 1959,
+      "trajectory replay": 0,
+      "linear plan": 0,
+      "effect check": 0,
+      "animation cue": 1763,
+      "motor program": 2915,
+      "controlled effect": 454,
+      "pair setup": 73,
+      "pair probe": 192,
+      "spatial exploration": 259,
+      "hypothesis test": 4,
+      "hypothesis use": 4
+    },
+    "decision_policy": "heuristic",
+    "exploration_profile": "hypothesis-range-search",
+    "systemone_outcomes": {
+      "selected": 0,
+      "low_confidence": 0,
+      "abstained": 0,
+      "probe_gap": 0,
+      "request_error": 0,
+      "cooldown": 0,
+      "order_disagreement": 0
+    },
+    "systemone_by_game": {
+      "sk48-d8078629": {
+        "routes": {
+          "exploration": 2130,
+          "animation cue": 1763,
+          "hypothesis test": 4,
+          "repeat motion": 154,
+          "archive frontier": 1959,
+          "motor program": 2915,
+          "spatial exploration": 259,
+          "pair probe": 192,
+          "controlled effect": 454,
+          "hypothesis use": 4,
+          "object contact": 70,
+          "pair setup": 73
+        },
+        "outcomes": {}
+      }
+    },
+    "chat_controller": {
+      "model": "ternary-bonsai-2.5-27b-q2_0",
+      "review_model": null,
+      "by_game": {
+        "sk48-d8078629": {
+          "chat_hypothesis_accepted": 2
+        }
+      },
+      "output_token_limit": 1024,
+      "reasoning_effort": "medium",
+      "hypothesis_format": "chat"
+    }
+  },
+  "card_id": "9d147dac-ffde-4515-8c96-8181804bf142",
+  "score": 0.0,
+  "environments": [
+    {
+      "id": "sk48-d8078629",
+      "runs": [
+        {
+          "guid": "aeb00e7f-66f1-4b89-8f63-f27317188839",
+          "score": 0.0,
+          "levels_completed": 0,
+          "actions": 10000,
+          "resets": 23,
+          "state": "GAME_OVER",
+          "completed": false,
+          "level_scores": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "level_actions": [
+            10000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "level_baseline_actions": [
+            61,
+            177,
+            101,
+            103,
+            230,
+            181,
+            125,
+            92
+          ]
+        }
+      ],
+      "score": 0.0,
+      "actions": 10000,
+      "levels_completed": 0,
+      "completed": false,
+      "level_count": 8,
+      "resets": 23
+    }
+  ],
+  "tags_scores": [
+    {
+      "id": "keyboard_click",
+      "score": 0.0,
+      "levels_completed": 0,
+      "actions": 10000,
+      "number_of_levels": 8,
+      "number_of_environments": 1
+    }
+  ],
+  "total_environments_completed": 0,
+  "total_environments": 1,
+  "total_levels_completed": 0,
+  "total_levels": 8,
+  "total_actions": 10000
+}

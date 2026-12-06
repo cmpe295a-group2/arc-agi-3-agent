@@ -1,0 +1,15 @@
+{
+  "agent": "random",
+  "game": "ka59",
+  "revision": "ka59-38d34dbb",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 99,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "701ac8eb0d469fec6268c2502bb8a6918660a974c7e3e6621d275a07193659ee",
+  "moves_sha256": "cad42d8b32078d3d2f43595f8fdb2e7553261cfb209d621ca528c37b58686c1f"
+}

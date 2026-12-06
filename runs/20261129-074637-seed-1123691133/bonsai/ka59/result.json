@@ -1,0 +1,16 @@
+{
+  "agent": "bonsai",
+  "game": "ka59",
+  "revision": "ka59-38d34dbb",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 99,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "03332ad40eac35ab26123472d64cb898b21bd9e5cb85daa02462d9ebe7369313",
+  "moves_sha256": "a113c301b1a57a23f66ced579843e5f03590ff8d54d9bf1788591db88fa6ef4f",
+  "model": "Ternary-Bonsai-2.5-27B-Q2_0.gguf"
+}

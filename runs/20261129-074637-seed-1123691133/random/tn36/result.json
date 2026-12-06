@@ -1,0 +1,15 @@
+{
+  "agent": "random",
+  "game": "tn36",
+  "revision": "tn36-ef4dde99",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 161,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "190f781fe42c83ce0be66b66ef27a1478e57a34d8f2796c49ff20c2bb49dfc7e",
+  "moves_sha256": "2aa91100e6c1ac3de28f79232bd535c97220383024f26addbdacaf94066cf6e4"
+}

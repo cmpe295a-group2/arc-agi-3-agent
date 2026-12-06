@@ -1,0 +1,18 @@
+{
+  "agent": "hybrid",
+  "game": "ar25",
+  "revision": "ar25-0c556536",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 13561,
+  "cleared_costs": [
+    256,
+    3305
+  ],
+  "won": false,
+  "resets": 77,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "63b7c615261879f1be6d1ff1d8d8190ea60d74aacc740808913a065200f42e5f",
+  "moves_sha256": "e83802ef713d5e631973a8c6ab0e0e2c0abf2594fc29bfe6eafef9e1b7e5b15f"
+}

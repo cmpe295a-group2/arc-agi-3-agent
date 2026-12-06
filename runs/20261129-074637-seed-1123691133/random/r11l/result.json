@@ -1,0 +1,17 @@
+{
+  "agent": "random",
+  "game": "r11l",
+  "revision": "r11l-495a7899",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10116,
+  "cleared_costs": [
+    116
+  ],
+  "won": false,
+  "resets": 577,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "566a2e22d5d6a086f7663dc990696aa29ac00cef6c3342cd0e9faa84ddb9a566",
+  "moves_sha256": "87a3908e1ea6ddeaf8b01a809f4475be9f8bd3c216ead7febc0ed32ea3af3290"
+}

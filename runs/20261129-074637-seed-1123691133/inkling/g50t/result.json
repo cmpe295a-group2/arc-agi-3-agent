@@ -1,0 +1,19 @@
+{
+  "agent": "inkling",
+  "game": "g50t",
+  "revision": "g50t-5849a774",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 15696,
+  "cleared_costs": [
+    5696
+  ],
+  "won": false,
+  "resets": 119,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "2f3e0376270284111532ecf7d7f96a065433080b304bd5a535b27895c96c4e7c",
+  "moves_sha256": "25495d96a33c549c90449bd603002bf83298557db77c8a57dd602c65dde0befa",
+  "model": "Inkling-2-Mini-UD-Q3_K_XL.gguf",
+  "responses": "model_outputs/model-responses.jsonl"
+}

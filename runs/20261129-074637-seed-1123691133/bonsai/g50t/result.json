@@ -1,0 +1,18 @@
+{
+  "agent": "bonsai",
+  "game": "g50t",
+  "revision": "g50t-5849a774",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 15163,
+  "cleared_costs": [
+    5163
+  ],
+  "won": false,
+  "resets": 115,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "ef6014aa873cda2ffe672006ce86bcc1b0561d7ae84468fc1e987477a6002d8e",
+  "moves_sha256": "0a02e5f9d1b94d84326f673a8009ff6608dd81e88280107636cc1ce012cd6c62",
+  "model": "Ternary-Bonsai-2.5-27B-Q2_0.gguf"
+}

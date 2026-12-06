@@ -1,0 +1,15 @@
+{
+  "agent": "explore",
+  "game": "vc33",
+  "revision": "vc33-5430563c",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 196,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "0eafc1b310a7ef1e95b2623ee81bc15e8e600163111c62ceada1484e82fdfe7e",
+  "moves_sha256": "d5664c287ffd564887d951c8deb330b7b11895354f00fd61e3d17cd5d21b381f"
+}

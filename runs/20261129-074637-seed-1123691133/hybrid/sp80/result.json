@@ -1,0 +1,17 @@
+{
+  "agent": "hybrid",
+  "game": "sp80",
+  "revision": "sp80-589a99af",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 11417,
+  "cleared_costs": [
+    1417
+  ],
+  "won": false,
+  "resets": 272,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "8656a7b5548b3d0e5c96e4dc3991a085c64a48bfcfd268da9303121f748c1070",
+  "moves_sha256": "8a0687c9646dd041e3f300fbac424b33441efd5832999270f61769a47c5b4be3"
+}

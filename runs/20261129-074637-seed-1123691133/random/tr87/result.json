@@ -1,0 +1,15 @@
+{
+  "agent": "random",
+  "game": "tr87",
+  "revision": "tr87-cd924810",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 77,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "0bca6349da0291aa2a4b2a708ddb3ff4069f1987f756676cb68e5c3784ff1e34",
+  "moves_sha256": "297333eea1106876a35b7597f65074064202ba57a982696c3b199cc66a07024d"
+}

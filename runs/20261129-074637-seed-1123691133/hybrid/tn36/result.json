@@ -1,0 +1,17 @@
+{
+  "agent": "hybrid",
+  "game": "tn36",
+  "revision": "tn36-ef4dde99",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 15313,
+  "cleared_costs": [
+    5313
+  ],
+  "won": false,
+  "resets": 246,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "64e06ccc4db011dcf887c7af7a88f39f5f272a33541e340eacf295e2c19a8e36",
+  "moves_sha256": "53aa8fad72139d680a96bec57af0f92fc2a580497030943e8bf8c79ef5786c26"
+}

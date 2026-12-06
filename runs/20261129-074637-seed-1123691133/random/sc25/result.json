@@ -1,0 +1,15 @@
+{
+  "agent": "random",
+  "game": "sc25",
+  "revision": "sc25-635fd71a",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 156,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "0ec68a9309767a8349015735df0a27bc2884bc1838ddb80f012fb6b6e469141c",
+  "moves_sha256": "df5c59379f5c86ac904ff421afb730675908d01c79ebb68943b42468b90d5944"
+}

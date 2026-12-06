@@ -1,0 +1,15 @@
+{
+  "agent": "random",
+  "game": "sb26",
+  "revision": "sb26-7fbdac44",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 51,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "a48a8076db1769129efedae724c1ff3a58746929eb76f85671073c00f794f976",
+  "moves_sha256": "a13256d5bf0f8210365c7d3abbc8bab49b06ab0840f6e1dc6c61db3b9593f85e"
+}

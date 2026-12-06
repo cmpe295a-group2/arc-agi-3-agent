@@ -1,0 +1,20 @@
+{
+  "agent": "inkling",
+  "game": "tu93",
+  "revision": "tu93-0768757b",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 11020,
+  "cleared_costs": [
+    952,
+    68
+  ],
+  "won": false,
+  "resets": 393,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "bbcd098ee1b1914267382d2f0b430458d2fd471ffc86bdb6657a06f9c859638d",
+  "moves_sha256": "cd6c990748cef9f0cc0a2014401653fcaed61df5dd6ee6cb44315902ed7333e1",
+  "model": "Inkling-2-Mini-UD-Q3_K_XL.gguf",
+  "responses": "model_outputs/model-responses.jsonl"
+}

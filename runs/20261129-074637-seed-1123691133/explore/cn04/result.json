@@ -1,0 +1,17 @@
+{
+  "agent": "explore",
+  "game": "cn04",
+  "revision": "cn04-2fe56bfb",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 13784,
+  "cleared_costs": [
+    3784
+  ],
+  "won": false,
+  "resets": 148,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "abd098954dc736dc4ee11803d558f951cd1a48e65fd89765ece11cc51db3f94a",
+  "moves_sha256": "aaa741614ace510584789904968140f4aedf8395439188bac9f99e01362bd789"
+}

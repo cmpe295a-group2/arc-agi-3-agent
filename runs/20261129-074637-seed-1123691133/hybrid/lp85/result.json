@@ -1,0 +1,21 @@
+{
+  "agent": "hybrid",
+  "game": "lp85",
+  "revision": "lp85-305b61c3",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 23102,
+  "cleared_costs": [
+    5,
+    4851,
+    3317,
+    3783,
+    1146
+  ],
+  "won": false,
+  "resets": 221,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "9d3e9122f88f3dc57f2ddbe1ea7c841939d2b6d9b16143e9c6b7d8f7cb4eba2a",
+  "moves_sha256": "dc8dffe06d16d5cdc3a4b696f0ef3e00bdeee4eb9b4b84f4859ac16545e13132"
+}

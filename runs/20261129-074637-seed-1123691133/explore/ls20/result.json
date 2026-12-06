@@ -1,0 +1,15 @@
+{
+  "agent": "explore",
+  "game": "ls20",
+  "revision": "ls20-9607627b",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 76,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "8fd0c7bed45842efe928a496b96a5e725ef114228bb6f34b2efe6d83fed37193",
+  "moves_sha256": "82cb38355684a2ed788f4c7fd9fdcf632e2193a9bf49bce044744a828cbfe85e"
+}

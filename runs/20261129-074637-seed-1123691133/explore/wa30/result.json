@@ -1,0 +1,15 @@
+{
+  "agent": "explore",
+  "game": "wa30",
+  "revision": "wa30-ee6fef47",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 49,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "4b0b2c3669e36882c448b9ef2f0d7487c0ba7ffc789be0385a19dfe971fb8e8a",
+  "moves_sha256": "72ec2bbb765f67158d5344c205a724880ed7b0840f577f74057883dc32cfee96"
+}

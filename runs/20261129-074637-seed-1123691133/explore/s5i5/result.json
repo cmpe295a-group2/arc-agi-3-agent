@@ -1,0 +1,15 @@
+{
+  "agent": "explore",
+  "game": "s5i5",
+  "revision": "s5i5-18d95033",
+  "seed": 1123691133,
+  "cap": 10000,
+  "actions": 10000,
+  "cleared_costs": [],
+  "won": false,
+  "resets": 196,
+  "scorecard": "scorecard.json",
+  "moves": "actions/actions.jsonl",
+  "card_sha256": "59af2a524749570d46c3d8b80a5a52009fa79fc7fff758753d3b74c3d12d65e2",
+  "moves_sha256": "1155bcc658015412faf6f33a902c8d8a1a5071de2eb5d119683077a1f177c03b"
+}
