@@ -1,0 +1,45 @@
+{
+ "game": "dc22",
+ "level": 1,
+ "members": [
+  0,
+  102,
+  24,
+  43,
+  142
+ ],
+ "offered": [
+  0,
+  102,
+  24,
+  43,
+  42,
+  44,
+  142
+ ],
+ "groups_called": [
+  "ACTION1",
+  "ACTION2",
+  "ACTION4",
+  "ACTION3",
+  "click on colour 9 (blue)",
+  "click on colour 8 (red)"
+ ],
+ "notes": {
+  "42": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "44": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)"
+ },
+ "numbers": {
+  "rules": 5,
+  "changing_cases": 347,
+  "claimed_exactness": 1.0,
+  "cell_coverage": 0.4042,
+  "case_coverage": 0.2075,
+  "wrong": 0.0,
+  "partial": 0.4092,
+  "unknown": 0.3833,
+  "unchanged_wrong": 0.0,
+  "clash_cases": 0
+ },
+ "source": "s3_check"
+}

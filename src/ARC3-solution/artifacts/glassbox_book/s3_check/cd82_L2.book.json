@@ -1,0 +1,66 @@
+{
+ "game": "cd82",
+ "level": 2,
+ "members": [
+  118,
+  143,
+  156,
+  64,
+  81,
+  188,
+  89,
+  209
+ ],
+ "offered": [
+  118,
+  143,
+  156,
+  64,
+  169,
+  210,
+  81,
+  183,
+  188,
+  89,
+  198,
+  199,
+  209,
+  106,
+  208,
+  105
+ ],
+ "groups_called": [
+  "ACTION2",
+  "ACTION3",
+  "ACTION4",
+  "ACTION1",
+  "ACTION5",
+  "click on colour 4 (darker gray)",
+  "click on colour 12 (orange)",
+  "click on colour 15 (purple)",
+  "click on colour 0 (white)"
+ ],
+ "notes": {
+  "169": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "210": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "183": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "198": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "199": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "106": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "208": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "105": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)"
+ },
+ "numbers": {
+  "rules": 8,
+  "changing_cases": 2324,
+  "claimed_exactness": 1.0,
+  "cell_coverage": 0.0661,
+  "case_coverage": 0.0835,
+  "wrong": 0.0,
+  "partial": 0.1945,
+  "unknown": 0.722,
+  "unchanged_wrong": 0.0,
+  "clash_cases": 0
+ },
+ "source": "s3_check"
+}

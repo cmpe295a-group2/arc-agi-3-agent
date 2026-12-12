@@ -1,0 +1,32 @@
+{
+ "game": "vc33",
+ "level": 1,
+ "members": [
+  5
+ ],
+ "offered": [
+  5,
+  6,
+  22
+ ],
+ "groups_called": [
+  "click on colour 9 (blue)"
+ ],
+ "notes": {
+  "6": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "22": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)"
+ },
+ "numbers": {
+  "rules": 1,
+  "changing_cases": 67,
+  "claimed_exactness": 1.0,
+  "cell_coverage": 0.1063,
+  "case_coverage": 0.0,
+  "wrong": 0.0,
+  "partial": 1.0,
+  "unknown": 0.0,
+  "unchanged_wrong": 0.0,
+  "clash_cases": 0
+ },
+ "source": "s3_check"
+}

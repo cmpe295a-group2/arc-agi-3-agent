@@ -1,0 +1,30 @@
+{
+ "game": "tr87",
+ "level": 1,
+ "members": [
+  65
+ ],
+ "offered": [
+  65
+ ],
+ "groups_called": [
+  "ACTION2",
+  "ACTION4",
+  "ACTION1",
+  "ACTION3"
+ ],
+ "notes": {},
+ "numbers": {
+  "rules": 1,
+  "changing_cases": 40000,
+  "claimed_exactness": 1.0,
+  "cell_coverage": 0.3552,
+  "case_coverage": 0.2507,
+  "wrong": 0.0,
+  "partial": 0.0,
+  "unknown": 0.7493,
+  "unchanged_wrong": 0.0,
+  "clash_cases": 0
+ },
+ "source": "s3_check"
+}

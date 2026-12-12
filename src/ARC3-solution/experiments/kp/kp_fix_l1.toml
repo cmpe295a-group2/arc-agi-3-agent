@@ -1,0 +1,26 @@
+# kp_fix_l1.toml - kp_fix.toml, and the explorer on level 1 too (20 Nov 2026).
+#
+# One setting more than kp_fix.toml (docs/4-knowledge-planner/kp-fixes.md, A3). Use it with
+# EVAL_KP=1 EVAL_KP_CONFIG=experiments/kp/kp_fix_l1.toml (the launcher's arm SOT-KP21X).
+
+[bridge]
+plan = true             # false = watch and learn only, never take a move (also EVAL_KP_PLAN=0)
+parse_cache = 4096      # screens whose objects are remembered. Speed only
+
+[see]
+mask = "none"           # as kp.toml
+edge_objects = "drop"   # as kp_fix.toml (B1)
+
+[planner]
+refuted_rules = "last"  # as kp_fix.toml (B3)
+probe = "unclicked"     # as kp_fix.toml (B6)
+mark_sizes = "apart"    # as kp_fix.toml (B4)
+
+[explore]
+keys = "e21"            # as kp_e21.toml
+clock = "agent"         # as kp_fix.toml (A1)
+deaths = "not_clock"    # as kp_fix.toml (A2)
+level1 = "e21"          # A3: on a game with keys the explorer plays level 1 too ("goose" = level 1 is Goose's)
+level1_moves = 1500     # ... for its first 1,500 moves there; a level 1 not cleared by then goes back to Goose.
+                        # On the four dev and seen games where the explorer clears level 1 it does so by
+                        # move 1,026 (tu93 407, cd82 570, ls20 611, m0r0 1,026)

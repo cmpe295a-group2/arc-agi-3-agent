@@ -1,0 +1,42 @@
+{
+ "game": "g50t",
+ "level": 1,
+ "members": [
+  83,
+  45,
+  40
+ ],
+ "offered": [
+  83,
+  82,
+  45,
+  100,
+  40,
+  39
+ ],
+ "groups_called": [
+  "ACTION2",
+  "ACTION4",
+  "ACTION3",
+  "ACTION5",
+  "ACTION1"
+ ],
+ "notes": {
+  "82": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "100": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "39": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)"
+ },
+ "numbers": {
+  "rules": 3,
+  "changing_cases": 371,
+  "claimed_exactness": 1.0,
+  "cell_coverage": 0.1814,
+  "case_coverage": 0.0,
+  "wrong": 0.0,
+  "partial": 0.2857,
+  "unknown": 0.7143,
+  "unchanged_wrong": 0.0,
+  "clash_cases": 0
+ },
+ "source": "s3_check"
+}

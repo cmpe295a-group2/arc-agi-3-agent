@@ -1,0 +1,61 @@
+{
+ "game": "m0r0",
+ "level": 1,
+ "members": [
+  2,
+  31
+ ],
+ "offered": [
+  2,
+  4,
+  6,
+  7,
+  8,
+  11,
+  82,
+  10,
+  9,
+  31,
+  32,
+  95,
+  96,
+  98,
+  28
+ ],
+ "groups_called": [
+  "ACTION1",
+  "ACTION4",
+  "ACTION2",
+  "ACTION3",
+  "ACTION5",
+  "click on colour 12 (orange)"
+ ],
+ "notes": {
+  "4": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "6": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "7": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "8": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "11": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "82": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "10": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "9": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "32": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "95": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "96": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "98": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)",
+  "28": "claim too narrow: it explains cells the book leaves unclaimed on 0 cases (needs 10)"
+ },
+ "numbers": {
+  "rules": 2,
+  "changing_cases": 889,
+  "claimed_exactness": 1.0,
+  "cell_coverage": 0.5351,
+  "case_coverage": 0.5298,
+  "wrong": 0.0,
+  "partial": 0.0,
+  "unknown": 0.4702,
+  "unchanged_wrong": 0.0,
+  "clash_cases": 0
+ },
+ "source": "s3_check"
+}

@@ -1,0 +1,120 @@
+# experiments/glassbox/glassbox.toml - every Glassbox knob, one section per stage.
+# A run copies this file into results/glassbox/<run>/config.toml; gate runs put its
+# hash into the pre-registration (docs/3-glassbox/glassbox-prereg.md). Each section
+# is read only by its own stage (custom_agents/gb/<stage>.py), so changing a knob
+# re-runs that stage and the ones after it, never the ones before.
+# Defaults and their reasons: docs/3-glassbox/glassbox-plan.md section 5.
+#
+# [unread] marks a setting that NO code reads (35 of them). They belong to parts that
+# were planned and not built: S5's probes, IMAGINE and contact goals, S3's priorities
+# and trust tiers, S4's repair calls, all of H2 SCHEDULER. They stay in the file because
+# its hash is registered (pre-registration section 7: 8c8e1cb023c827d2) and deleting a
+# setting would change it. Comments are not part of the hash.
+
+[run]
+tier = "dev"                      # [unread] dev | seen | ab_offline | untouched (untouched: only inside the confirm)
+manifest = "results/confirm_upgrade/20260927_221915/manifest.tsv"
+seed = 0
+
+[mask]                            # S0
+complete_bars = true              # run each bar in the decoration mask to the screen's edges (false: CP1's mask)
+bar_min_length = 8                # a run of masked cells along an edge row or column at least this long is a bar
+band = 4                          # how near an edge a bar's row or column lies (gridtools.BAR_BORDER)
+fit_moves = 300                   # the transfer level's fit split, as CP1's
+
+[see]                             # S1
+version = 1                       # [unread]
+connectivity = 4
+large_cells = 1024
+relations_scope = "changed+clicked"  # [unread] as built: the move's subject (mover or clicked object), and ahead of every moved object
+ray_max = 64
+text_lines = 12
+compact_items = 8                 # a change S1 "explains" is at most this many whole-object items
+mover_min_buttons = 2
+mover_min_moves = 10
+matrix_size_buckets = [1, 4, 16, 64]
+
+[vocab]                           # H1
+version = 1                       # [unread] registered as glassbox_vocab_v1
+enabled = true
+max_doc_tokens = 1500             # [unread]
+
+[write]                           # S2
+k_first = 4
+calls_per_group = 8
+max_groups = 12
+examples = 6
+facts = true
+exceptions = false                # exception prompts: not built (the plan's cut line; S2 v1)
+thinking = true
+answer_tokens_offline = 20480
+answer_tokens_online = 12288      # [unread]
+code_only_retry = true
+repairs = 1
+
+[check]                           # S3
+guard_max_literals = 2
+guard_holdout = 0.30
+guard_min_wrong = 3
+guard_seed = 0                    # the hold-out's random.Random seed (G0: settled as 0, prereg section 3)
+guard_colour_features = "params"  # "params" | "off"
+auto_exception = true
+priorities = true                 # [unread]
+max_rules_per_group = 4           # [unread]
+trusted_min_cases = 20            # [unread]
+axiom_min_cases = 60              # [unread]
+axiom_min_levels = 2              # [unread]
+
+[carry]                           # S4
+fit_moves_offline = 300           # [unread]
+online_min_cases = 10
+online_max_wait = 1000
+noop_min_clicks = 20
+roles_in_bind = false             # S4 v1: break ties between exact bindings by S1's roles (false: CP1's choice)
+repair_calls = 1                  # [unread]
+
+[act]                             # S5 (online)
+prune = true
+probe = true                      # [unread]
+hints = true
+imagine = false                   # [unread] on only after its M3 build and precondition (section 7.3)
+contact = false                   # [unread]
+progress = false                  # [unread]
+alpha = 0.1
+beta = 2.0                        # [unread]
+gamma = 1.0
+probe_share = 0.05                # [unread]
+probe_moves = 30                  # [unread]
+hint_drop_moves = 2000
+w = [1.0, 1.0, 2.0, 1.0]          # [unread] w1 changed, w2 new position, w3 goal progress, w4 already seen
+imagine_depth = 4                 # [unread]
+iw_prune = true                   # [unread]
+contact_max_steps = 30            # [unread]
+override_cap_run = 10000          # [unread]
+override_stall = 500              # [unread]
+colour_judge = "level_end"        # S5 v2 (3 Nov, tuned on dev games): colour no-ops judged at the level's end;
+                                  # "click" = v1, each click when made (docs/3-glassbox/s5-v2.md)
+mask_bars = true                  # S5 v2: the guide's online mask with S0's bars run to the edges (false = v1)
+replay_mask = "s0"                # the replay only: "agent" tells the guide what the agent's own mask saw
+
+[schedule]                        # H2 (online)
+warmup_moves = 2000               # [unread]
+contradictions_before_repair = 3  # [unread]
+stall_coverage = 0.80             # [unread]
+requests = 16                     # [unread]
+k = 2                             # [unread]
+completions = 48                  # [unread]
+tokens = 400000                   # [unread]
+sleep_mode = false                # [unread]
+
+[templates]                       # H3
+enabled = false                   # true only in GB+T arms
+catalog = "artifacts/glassbox_templates_v1.jsonl"
+search_budget_s = 240
+max_templates = 60
+
+[show]                            # S6
+cases_per_flag = 50
+flags = ["WRONG", "NEAR", "UNCLAIMED", "CONFLICT", "EXACT", "GUARD-FIXED", "DEMOTED",
+         "PRUNED-BUT-CHANGED", "IMAGINED-MISMATCH", "PROBE", "LEVEL-UP"]   # S6 v0 computes the first five
+png_dpi = 200                     # [unread]

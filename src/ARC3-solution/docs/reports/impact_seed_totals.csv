@@ -1,0 +1,26 @@
+agent,runs_read_at,run,levels_by_1000,levels_by_2000,levels_by_5000,levels_by_10000,levels_by_30000,levels_by_100000
+Baseline Goose,100000,results/sweeps/sweep_20260917_224431.manifest:A0 seed 0,5,6,10,11,16,20
+Baseline Goose,100000,results/sweeps/sweep_20260917_224431.manifest:A0 seed 1,4,5,7,11,16,17
+Baseline Goose,100000,results/sweeps/sweep_20260917_224431.manifest:A0 seed 2,4,6,7,9,14,17
+Baseline Goose,5000,results/kp/final/20261204_185507/manifest.tsv:goose seed 21,5,7,9,,,
+Baseline Goose,5000,results/kp/final/20261204_185507/manifest.tsv:goose seed 22,4,6,7,,,
++ novelty label,100000,results/sweeps/sweep_20260917_224431.manifest:A1 seed 0,6,7,9,13,19,24
++ novelty label,100000,results/sweeps/sweep_20260917_224431.manifest:A1 seed 1,4,6,9,12,18,26
++ novelty label,100000,results/sweeps/sweep_20260917_224431.manifest:A1 seed 2,3,5,8,12,18,29
+Adopted Goose,100000,results/confirm_upgrade/20260927_221915/manifest.tsv:mb_gated_att seed 0,5,7,16,21,26,40
+Adopted Goose,100000,results/confirm_upgrade/20260927_221915/manifest.tsv:mb_gated_att seed 1,5,9,15,20,27,39
+Adopted Goose,100000,results/confirm_upgrade/20260927_221915/manifest.tsv:mb_gated_att seed 2,3,9,16,21,25,33
+Adopted Goose,100000,results/glassbox/g4/online/manifest.tsv:A0-fresh seed 0,3,7,15,21,28,35
+Adopted Goose,100000,results/glassbox/g4/online/manifest.tsv:A0-fresh seed 1,4,9,18,21,28,35
+Adopted Goose,100000,results/glassbox/g4/online/manifest.tsv:A0-fresh seed 2,5,11,16,19,23,31
+Adopted Goose,5000,results/kp/final/20261204_185507/manifest.tsv:adopted seed 21,5,10,16,,,
+Adopted Goose,5000,results/kp/final/20261204_185507/manifest.tsv:adopted seed 22,5,8,15,,,
++ Glassbox guide,100000,results/glassbox/g4/online/manifest.tsv:GB seed 0,6,11,19,21,30,36
++ Glassbox guide,100000,results/glassbox/g4/online/manifest.tsv:GB seed 1,4,7,16,21,29,36
++ Glassbox guide,100000,results/glassbox/g4/online/manifest.tsv:GB seed 2,4,10,15,21,26,38
++ 3 more upgrades (SOT),5000,results/kp/final/20261204_185507/manifest.tsv:SOT seed 21,8,12,19,,,
++ 3 more upgrades (SOT),5000,results/kp/final/20261204_185507/manifest.tsv:SOT seed 22,9,14,21,,,
++ planner (E20),5000,results/kp/final/20261204_185507/manifest.tsv:SOT-KP seed 21,15,21,34,,,
++ planner (E20),5000,results/kp/final/20261204_185507/manifest.tsv:SOT-KP seed 22,17,24,29,,,
++ explorer (E21) and repairs,5000,results/kp/final/20261204_185507/manifest.tsv:SOT-KP21F seed 21,21,28,32,,,
++ explorer (E21) and repairs,5000,results/kp/final/20261204_185507/manifest.tsv:SOT-KP21F seed 22,21,26,34,,,

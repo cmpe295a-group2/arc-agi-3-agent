@@ -1,0 +1,28 @@
+# kp_fix.toml - the Knowledge Planner's settings with the explorer and the repairs on (20 Nov 2026).
+#
+# kp_e21.toml, and the repairs of custom_agents/kp_fixes.py that passed their check on recordings
+# (docs/4-knowledge-planner/kp-fixes.md). kp.toml and kp_e21.toml are left as their tests ran them.
+# Use it with EVAL_KP=1 EVAL_KP_CONFIG=experiments/kp/kp_fix.toml (the launcher's arm SOT-KP21F).
+
+[bridge]
+plan = true             # false = watch and learn only, never take a move (also EVAL_KP_PLAN=0)
+parse_cache = 4096      # screens whose objects are remembered. Speed only
+
+[see]
+mask = "none"           # as kp.toml
+edge_objects = "drop"   # B1: an object that runs the whole length of a screen edge is not a piece
+                        # ("keep" = the reference)
+
+[planner]
+refuted_rules = "last"  # B3: a goal rule refuted on fewer levels than it was confirmed on is tried after
+                        # the rules never refuted ("never" = the reference: it is not tried again)
+probe = "unclicked"     # B6: also probe each object of a kind nobody has clicked yet ("known" = the
+                        # reference: kinds whose click changed something, and kinds never seen)
+mark_sizes = "apart"    # B4: a mark rule is also tried on the marks of one size at a time
+                        # ("together" = the reference)
+
+[explore]
+keys = "e21"            # as kp_e21.toml
+clock = "agent"         # A1: E21's clock also takes the bars Goose has found ("e21" = the reference)
+deaths = "not_clock"    # A2: a game over at the level's longest life is the step bar's, and is not booked
+                        # against the last move ("all" = the reference)

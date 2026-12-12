@@ -1,0 +1,34 @@
+{
+ "game": "tu93",
+ "level": 1,
+ "members": [
+  59,
+  67,
+  88
+ ],
+ "offered": [
+  59,
+  67,
+  88
+ ],
+ "groups_called": [
+  "ACTION1",
+  "ACTION4",
+  "ACTION2",
+  "ACTION3"
+ ],
+ "notes": {},
+ "numbers": {
+  "rules": 3,
+  "changing_cases": 61,
+  "claimed_exactness": 1.0,
+  "cell_coverage": 0.5902,
+  "case_coverage": 0.5902,
+  "wrong": 0.0,
+  "partial": 0.0,
+  "unknown": 0.4098,
+  "unchanged_wrong": 0.0,
+  "clash_cases": 0
+ },
+ "source": "s3_check"
+}
